@@ -32,4 +32,11 @@ Label on unit: S1, 7.4 V (2S Li-ion), 12 V input. Listings say 4400 mAh.
 
 ## Arm
 - [SO-ARM100/101 (STS3215 servos, 7.4 V version)](https://github.com/TheRobotStudio/SO-ARM100)
+- [SO-ARM102 (Robonine)](https://github.com/roboninecom/SO-ARM102): SO-101 successor, same joint layout and LeRobot names, parallel gripper, PET-CF frame, 300 g payload, 483 mm reach. Follower runs on 12 V (STS3235/STS3250/STS3215 12 V), so a 2S pack needs a boost converter.
+- [AM-ARM200](https://github.com/liyiteng/AM-ARM): 6+1 DoF Feetech arm, LeRobot compatible
+- [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot): catalog of LeRobot-compatible arms, grippers and mobile manipulators
 - [LeRobot](https://github.com/huggingface/lerobot)
+
+## Similar mobile manipulators
+- [LeKiwi](https://github.com/SIGRobotics-UIUC/LeKiwi): SO-101 on a 3-wheel omni base, supported in LeRobot
+- [XLeRobot](https://github.com/Vector-Wangel/XLeRobot): dual SO-101 mobile home robot, about $660
